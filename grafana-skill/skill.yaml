@@ -1,0 +1,7 @@
+name: grafana
+description: Access Grafana dashboards and metrics
+tools:
+  - name: list_dashboards
+    description: List all Grafana dashboards
+  - name: get_dashboard
+    description: Get a dashboard by UID
